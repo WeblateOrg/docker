@@ -3,7 +3,7 @@ FROM weblate/dev:2026.49.0@sha256:5240bb814d55c3b20aa9580733788f268ef0dab88ac2da
 ARG TARGETARCH
 
 # renovate: datasource=pypi depName=Weblate versioning=pep440
-ENV WEBLATE_VERSION=2026.11.2
+ENV WEBLATE_VERSION=2026.12
 ENV WEBLATE_EXTRAS=all,zxcvbn,saml,wsgi,wllegal,oidc
 
 SHELL ["/bin/bash", "-o", "pipefail", "-x", "-c"]
@@ -54,7 +54,7 @@ RUN find /app/src -name '*.patch' -print0 | sort -z | \
 FROM weblate/base:2026.49.0@sha256:0d2299fd3a61e939096161bef48e82ef086bb00bb60b48de5414279f5fdcf8e2 AS final
 
 # renovate: datasource=pypi depName=Weblate versioning=pep440
-ENV WEBLATE_VERSION=2026.11.2
+ENV WEBLATE_VERSION=2026.12
 
 LABEL name="Weblate"
 LABEL version=$WEBLATE_VERSION
