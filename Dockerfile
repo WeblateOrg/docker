@@ -1,4 +1,4 @@
-FROM weblate/dev:2026.50.0@sha256:25069296a7057161f7c79309775bf4499be985090008e9a43068f4f76cae78a8 AS build
+FROM weblate/dev:2026.51.0@sha256:c21bcd1d2fdd26f3bbfd2b710f9658d6bc43d09d1aa7470b028c73d5526dbb41 AS build
 
 ARG TARGETARCH
 
@@ -51,7 +51,7 @@ RUN find /app/src -name '*.patch' -print0 | sort -z | \
   xargs -n1 -0 -r patch -p1 -d "/app/venv/lib/python${PYVERSION}/site-packages/" -i
 
 
-FROM weblate/base:2026.50.0@sha256:cd8f07829f0e292980303e3d62a9d8a100d54149a94dc44531e1fe3f8b93257a AS final
+FROM weblate/base:2026.51.0@sha256:f2a556fe2aa55e8b840408b8a9fbee527d033cd1d9eb7d602ae71f24a16265cc AS final
 
 # renovate: datasource=pypi depName=Weblate versioning=pep440
 ENV WEBLATE_VERSION=2026.12.2
