@@ -1,4 +1,4 @@
-FROM weblate/dev:2026.51.0@sha256:c21bcd1d2fdd26f3bbfd2b710f9658d6bc43d09d1aa7470b028c73d5526dbb41 AS build
+FROM weblate/dev:2026.52.0@sha256:1e9925c4fd58dcafa5c52a22b243faf1a803490177f6fcf165ad7eeafcc6fc9e AS build
 
 ARG TARGETARCH
 
