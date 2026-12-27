@@ -51,7 +51,7 @@ RUN find /app/src -name '*.patch' -print0 | sort -z | \
   xargs -n1 -0 -r patch -p1 -d "/app/venv/lib/python${PYVERSION}/site-packages/" -i
 
 
-FROM weblate/base:2026.52.0@sha256:a08606cbfeec26314bf41c85f5a4cf5c230559ed3ba81d218d54db91131066ec AS final
+FROM weblate/base:2026.53.0@sha256:67dc9850ac6df8c9e9fcdc71a86837c3c8de1e43dacaccf97107c0728ff0e8ba AS final
 
 # renovate: datasource=pypi depName=Weblate versioning=pep440
 ENV WEBLATE_VERSION=2026.12.2
